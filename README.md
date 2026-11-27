@@ -48,7 +48,7 @@ Everything else updates automatically. Check rows should always show 0.
 )
 
 ## What I learned
-[How these worksheets connect]
+BUild and connect the tabs seamlessly
 
 ## Next steps
 - Add CAC, LTV and runway calculations
